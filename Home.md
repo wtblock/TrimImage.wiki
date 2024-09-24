@@ -28,6 +28,30 @@ As you can see, the outlines do not need any adjustments, so I was able to proce
 
 ![image](https://github.com/user-attachments/assets/fa05017e-1dc9-4fe4-a948-9a8764f3a819)
 
+The issue is evident in the image above, as the final crop doesn't align with the preview screen's display. There's a narrow strip of cardstock, approximately forty pixels wide, at the image's top. Currently, it's necessary to manually crop each output image file, which means I'm visiting the editor as frequently as I did prior to using VueScan. However, the key improvement is that I now have separate files for each photo instead of just one. This is advantageous as it allows for the creation of a program to automatically trim these individual files, which is precisely the purpose of TrimImage.
+
+The image presented is a classic instance of an event from the past captured in a series of photographs, thirty-seven to be exact:
+
+![image](https://github.com/user-attachments/assets/7cd899e1-dece-4561-b3fa-8f41ada2fa79)
+
+Each image displays a forty-pixel error at the top, and one image shows a seventy-pixel error. To demonstrate how it functions, I will execute the TrimImage program in the command prompt:
+
+![image](https://github.com/user-attachments/assets/a8caf3fa-863c-4315-a457-c700ab5ebac4)
+
+The command line is: 
+
+    TrimImage . t=70 b=5 l=5 r=5
+
+The dot after the program indicates that the current folder is being used and the other parameters represent top, bottom, left, and right in pixels. For this command to work, TrimImage must be in the executable path, otherwise an entire pathname to the executable would be required. The five-pixel correction to the side other than the top was necessary because some of the images had minor errors along those sides.
+
+As the program runs, a status update ticker shows which image is currently being processed and the changes made to its dimensions. The original images remain unaltered, while the modified versions are stored in a sub-folder named "Corrected." In this instance, all thirty-seven images were adjusted in under ten seconds. The outcomes can be found in the "Corrected" folder as shown here:
+
+![image](https://github.com/user-attachments/assets/31e8f935-3556-4277-a314-8ac4de7173d0)
+
+
+
+
+
 
 
 
