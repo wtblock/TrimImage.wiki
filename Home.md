@@ -48,6 +48,28 @@ As the program runs, a status update ticker shows which image is currently being
 
 ![image](https://github.com/user-attachments/assets/31e8f935-3556-4277-a314-8ac4de7173d0)
 
+After reviewing the results, I move the corrected images back to the original folder and delete the corrected folder.
+
+## Forcing Aspect Ratio
+
+This procedure calculates the trimming necessary to force the image to use a specified aspect ratio. This is important to me because I publish my scanned images in a Microsoft Word document, and I want the images to line up neatly on a page.
+
+![image](https://github.com/user-attachments/assets/c960fed9-d558-4e9f-abb6-a888e005c242)
+
+Without the ability to force the aspect ratio, an orderly grid like you see above is not possible. Most photographs are near to a 3:2 aspect ratio, so that is the standard I have adopted for my books. If the image is in portrait mode, TrimImage with reverse the aspect given to be 2:3. Now that all the images have been cleaned up with the trimming done above, I will run another command to set the aspect ratio to 3:2:
+
+![image](https://github.com/user-attachments/assets/d5e892ae-7b8d-42c3-9c51-783cb64815bc)
+
+Like the trimming operation, a status is output to the screen for the user to see the progress. Again, the original photographs are not modified but are instead copied to the sub-folder "Corrected." Since a 3:2 ratio is one and a half, we can verify the results by looking at the resulting dimensions:
+
+![image](https://github.com/user-attachments/assets/dbcfe624-2dc7-4178-bf19-937cc698cf43)
+
+The Dimensions column is in the format of "width x height" in pixels. The highlighted landscape photograph has dimensions of 2922 x 1948. If you divide 2922 by 1948, the result is 1.5 as expected. In the following, a portrait photograph is highlighted:
+
+![image](https://github.com/user-attachments/assets/9deaba6e-1c71-47bf-a9ef-65659fdb6a2b)
+
+The dimensions are 1908 x 2863, so for portrait mode we divide the height by the width, 2863 / 1908, which yields the expected 1.5.
+
 
 
 
