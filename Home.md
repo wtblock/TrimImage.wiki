@@ -60,6 +60,10 @@ Without the ability to force the aspect ratio, an orderly grid like you see abov
 
 ![image](https://github.com/user-attachments/assets/d5e892ae-7b8d-42c3-9c51-783cb64815bc)
 
+The command line is: 
+
+    TrimImage . a=3:2
+
 Like the trimming operation, a status is output to the screen for the user to see the progress. Again, the original photographs are not modified but are instead copied to the sub-folder "Corrected." Since a 3:2 ratio is one and a half, we can verify the results by looking at the resulting dimensions:
 
 ![image](https://github.com/user-attachments/assets/dbcfe624-2dc7-4178-bf19-937cc698cf43)
